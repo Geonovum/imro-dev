@@ -11,3 +11,4 @@ Ten opzichte van de vorige versie (v0.13) zijn logische regels gewijzigd voor:
 * reactieve aanwijzing: per 1-1-2026 als plannaam= 'TAM-reactieve interventie[spatie][plannaam]' en planstatus ‘ontwerp’ nieuwe upload blokkeren;
 * voorbereidingsbesluit: per 1-1-2026 upload blokkeren voor Rijk, provincies en gemeenten;
 
+* validatieregel die vastgesteld TAM projectbesluit na 2025-01-01 goedkeurt toegevoegd.
