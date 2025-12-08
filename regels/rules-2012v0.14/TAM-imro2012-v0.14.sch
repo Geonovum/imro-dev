@@ -208,14 +208,7 @@
                     and
                     not (starts-with(imro:naam, 'TAM-projectbesluit '))
                     )          
-                or
-                    (
-                    number(translate(imro:planstatusInfo/imro:PlanstatusEnDatum/imro:datum, '-', '')) &gt;= 20250101
-                    and
-                    imro:planstatusInfo/imro:PlanstatusEnDatum/imro:planstatus = 'vastgesteld'
-                    and
-                    starts-with(imro:naam, 'TAM-projectbesluit ')
-                    )    
+                
                 
                 ">
                 IMRO-object <iso:value-of select="name()"/> 

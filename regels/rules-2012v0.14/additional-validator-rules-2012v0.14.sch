@@ -778,8 +778,7 @@ Geometrie waarnaar verwezen wordt bevat: Surfaces: <iso:value-of select="$begren
              |___/                                                                        |___/             |___/                             
  
 -->
-    <!-- BEGIN Validaties t.b.v. Tijdelijke Alternatieve Maatregel c.q. Overgangsrecht Omgevingswet -->
-    <iso:let name="identificatie" value="@gml:id"/>
+     <iso:let name="identificatie" value="@gml:id"/>
     <iso:pattern id="OwTAMuitgebreid">   
         
         
@@ -939,14 +938,7 @@ Geometrie waarnaar verwezen wordt bevat: Surfaces: <iso:value-of select="$begren
                     and
                     not (starts-with(imro:naam, 'TAM-projectbesluit '))
                     )          
-                or
-                    (
-                    number(translate(imro:planstatusInfo/imro:PlanstatusEnDatum/imro:datum, '-', '')) &gt;= 20250101
-                    and
-                    imro:planstatusInfo/imro:PlanstatusEnDatum/imro:planstatus = 'vastgesteld'
-                    and
-                    starts-with(imro:naam, 'TAM-projectbesluit ')
-                    )    
+                
                 
                 ">
                 IMRO-object <iso:value-of select="name()"/> 
@@ -1212,6 +1204,7 @@ Geometrie waarnaar verwezen wordt bevat: Surfaces: <iso:value-of select="$begren
         
     </iso:pattern>
     <!-- EINDE Validaties t.b.v. Tijdelijke Alternatieve Maatregel c.q. Overgangsrecht Omgevingswet -->
+  
 <!-- 
 
        _           _                   _ _     _       _   _         ____                                                          _     _   
