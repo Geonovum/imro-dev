@@ -44,6 +44,7 @@
  * 28-11-2024   WQ  Regels uit TAM-imro2012-v0.12.sch gekopieerd.
  * 21-01-2025   WQ  Regel voor reactieve interventie verwijderd.
  * 14-10-2025   AdB Regels voor Aanwijzingsbesluit, Bestemmingsplan, Inpassingsplan, Provinciale verordening en Voorbereidingsbesluit aangepast naar regelgeving per 01-01-2026 
+ * 12-08-2025   WQ  Vastgestelde TAM projectebesluiten vanaf 01-01-2025 nu wel goedgekeurd.
  *
  ******************************************************************************/
 
