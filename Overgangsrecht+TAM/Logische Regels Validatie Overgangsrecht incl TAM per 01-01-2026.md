@@ -1,6 +1,6 @@
 # Logische regels validatie Wro instrumenten overgangsrecht inclusief tijdelijke alternatieve maatregelen (TAM)
 
-Werkversie 18 september 2025
+Definitief 18 september 2025
 
 Ten opzichte van de vorige versie (19 december 2024) zijn logische regels gewijzigd voor: 
 
