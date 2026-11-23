@@ -149,7 +149,7 @@ Wijziging van het Bep zorgt dat gemeenten per 1-1-2025 geen omgevingsvisie met d
     planstatus= 'vastgesteld' of planstatus =’ontwerp’, anders upload blokkeren.
 - vanaf 1-1-2025 plantype structuurvisie van gemeente (_G) doorlaten als
     planstatus= 'vastgesteld', anders upload blokkeren.
-- vanaf 1-1-2027 kan plantype structuurvisie van gemeente (_G) alleen worden geladen als de (besluit)datum uiterlijk 31 december 2026 met de planstatus= 'vastgesteld'. Anders upload blokkeren.
+- vanaf 1-1-2027 kan plantype structuurvisie van gemeente (_G) alleen worden geladen als de (besluit)datum uiterlijk 31 december 2026 is met de planstatus= 'vastgesteld'. Anders upload blokkeren.
 	Toelichting: 
 	Per 1 januari 2027 moet elke gemeente beschikken over een omgevingsvisie. Dat is wettelijk verplicht op grond van het overgangsrecht van de Omgevingswet. De omgevingsvisie moet inhoudelijk voldoen aan de eisen van de wet. Daarnaast moet de visie technisch zijn opgesteld conform de STOP/TPOD-standaard.
 
