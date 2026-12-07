@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
 /*******************************************************************************
- * File: additional-validator-rules2012v0.qw.sch
+ * File: additional-validator-rules2012v0.16.sch
  * (C) Logica, 2011
  * 2018: Geonovum, Thijs Brentjens (TB)
  * 2024: Geonovum, Wilko Quak (WQ)
@@ -36,7 +36,8 @@
  * 22-11-2024   WQ  Regels aangepast voor 2025, documentatie aangepast
  * 21-01-2025   WQ  Regel voor reactieve interventie verwijderd.
  * 14-10-2025   AdB Regels voor Aanwijzingsbesluit, Bestemmingsplan, Inpassingsplan, Provinciale verordening en Voorbereidingsbesluit aangepast naar regelgeving per 01-01-2026 
- * 12-08-2025   WQ  Vastgestelde TAM projectebesluiten vanaf 01-01-2025 nu wel goedgekeurd.
+ * 12-08-2025   WQ  Vastgestelde TAM projectebesluiten vanaf 01-01-2025 nu wel goedgekeurd. (zou dit 8-12 moeten zijn?)
+ * 07-12-2026   WQ  Vanaf 1-1-2027 kan plantype structuurvisie van gemeente (_G) alleen worden geladen als de (besluit)datum uiterlijk 31 december 2026 is met de planstatus= 'vastgesteld'. Anders upload blokkeren.
 
 ******************************************************************************/
 -->
@@ -416,31 +417,17 @@
         <!-- BEGIN VALIDATIES SVPG: STRUCTUURVISIEPLANGBIED_G -->
         
         <!-- SVPG-001: Blokkeren STRUCTUURVISIE GEMEENTE per 01-01-2024 -->
-         <!-- Na 2024-01-01 mag voor objecttype Structuurvisieplangebied_G typePlan niet zijn 'structuurvisie', tenzij planstatus is ontwerp of vastgesteld-->
+         <!-- Vanaf 1-1-2027 kan plantype structuurvisie van gemeente (_G) alleen worden geladen als de (besluit)datum uiterlijk 31 december 2026 is met de planstatus= 'vastgesteld'. Anders upload blokkeren. -->
          <iso:rule context="//imro:Structuurvisieplangebied_G[imro:typePlan = 'structuurvisie']">
              <iso:assert
                  test=" 
-                     number(translate(imro:planstatusInfo/imro:PlanstatusEnDatum/imro:datum, '-', '')) &lt; 20240101
-                 or
-                 (
-                     number(translate(imro:planstatusInfo/imro:PlanstatusEnDatum/imro:datum, '-', '')) &gt;= 20240101 
-                     and
-                     number(translate(imro:planstatusInfo/imro:PlanstatusEnDatum/imro:datum, '-', '')) &lt; 20250101 
-                     and 
-                     (imro:planstatusInfo/imro:PlanstatusEnDatum/imro:planstatus = 'vastgesteld'  
-                     or 
-                     imro:planstatusInfo/imro:PlanstatusEnDatum/imro:planstatus = 'ontwerp')
-                 )
-                 or
-                 (                
-                     number(translate(imro:planstatusInfo/imro:PlanstatusEnDatum/imro:datum, '-', '')) &gt;= 20250101 
+                     number(translate(imro:planstatusInfo/imro:PlanstatusEnDatum/imro:datum, '-', '')) &lt;= 20270101 
                      and 
                      imro:planstatusInfo/imro:PlanstatusEnDatum/imro:planstatus = 'vastgesteld'  
-                 )
                  "> 
                  IMRO-object met gml:id <iso:value-of select="@gml:id"/>, 
                  type = <iso:value-of select="name()"/>: 
-                 Fout SVPG-001: vanaf 1 januari 2025 mag een gemeente alleen een vastgestelde omgevingsvisie publiceren op basis van het Wro plantype structuurvisie publiceren als voor 1 januari 2025 de procedure is aangevangen.
+                 Fout SVPG-001: vanaf 1 januari 2027 mag een gemeente alleen omgevingsvisie publiceren op basis van het Wro plantype structuurvisie als deze uiterlijk 31 december 2026 is vastgesteld
                  </iso:assert>
          </iso:rule>
         
