@@ -138,11 +138,11 @@
                         <scenarioAssociation-array>
                             <scenarioAssociation>
                                 <field name="url">
-                                    <String>Overgangsrecht+TAM/validatie_testbestanden_per01012026/aanwijzingsbesluit/20250101/BSGX-004_aanwijzigingsbesluit_rijk_20250101_fout.gml</String>
+                                    <String>Overgangsrecht+TAM/validatie_testbestanden_per01012027/structuurvisie/gemeente/NL.IMRO.0119.ZoDoenWeGroen-vastgesteld-in-2026-moet-goedgekeurd.gml</String>
                                 </field>
                                 <field name="scenarioIds">
                                     <list>
-                                        <String>TAM IMRO validatie V14</String>
+                                        <String>TAM IMRO validatie V16</String>
                                     </list>
                                 </field>
                                 <field name="scenarioTypes">
@@ -158,31 +158,11 @@
                             </scenarioAssociation>
                             <scenarioAssociation>
                                 <field name="url">
-                                    <String>Overgangsrecht+TAM/validatie_testbestanden_per01012026/aanwijzingsbesluit/20250101/BSGX-004_aanwijzigingsbesluit_provincie_20250101_goed.gml</String>
+                                    <String>Overgangsrecht+TAM/validatie_testbestanden_per01012027/structuurvisie/gemeente/NL.IMRO.0119.ZoDoenWeGroen-ontwerp-in-2026-moet-geweigerd.gml</String>
                                 </field>
                                 <field name="scenarioIds">
                                     <list>
-                                        <String>TAM IMRO validatie V14</String>
-                                    </list>
-                                </field>
-                                <field name="scenarioTypes">
-                                    <list>
-                                        <String>Validation_scenario</String>
-                                    </list>
-                                </field>
-                                <field name="scenarioStorageLocations">
-                                    <list>
-                                        <Byte>2</Byte>
-                                    </list>
-                                </field>
-                            </scenarioAssociation>
-                            <scenarioAssociation>
-                                <field name="url">
-                                    <String>Overgangsrecht+TAM/validatie_testbestanden_per01012026/aanwijzingsbesluit/20233112/BSGX-004_aanwijzigingsbesluit_provincie_20231231_goed.gml</String>
-                                </field>
-                                <field name="scenarioIds">
-                                    <list>
-                                        <String>TAM IMRO validatie V14</String>
+                                        <String>TAM IMRO validatie V16</String>
                                     </list>
                                 </field>
                                 <field name="scenarioTypes">
@@ -226,7 +206,7 @@
                                                 </validationEngine>
                                             </field>
                                             <field name="allowAutomaticValidation">
-                                                <Boolean>true</Boolean>
+                                                <Boolean>false</Boolean>
                                             </field>
                                             <field name="extensions">
                                                 <null/>
@@ -243,7 +223,7 @@
                                                         <Integer>7</Integer>
                                                     </field>
                                                     <field name="uri">
-                                                        <String>${pdu}/regels/rules-2012v0.14/TAM-imro2012-v0.14.sch</String>
+                                                        <String>${pdu}/regels/rules-2012v0.16/TAM-imro2012-v0.16.sch</String>
                                                     </field>
                                                 </validationUnitSchema>
                                             </field>
@@ -254,7 +234,7 @@
                                     <String>Validation_scenario</String>
                                 </field>
                                 <field name="name">
-                                    <String>TAM IMRO validatie V14</String>
+                                    <String>TAM IMRO validatie V16</String>
                                 </field>
                             </validationScenario>
                         </validationScenario-array>
