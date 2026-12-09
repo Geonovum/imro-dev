@@ -138,7 +138,7 @@
                         <scenarioAssociation-array>
                             <scenarioAssociation>
                                 <field name="url">
-                                    <String>Overgangsrecht+TAM/validatie_testbestanden_per01012027/structuurvisie/gemeente/NL.IMRO.0119.ZoDoenWeGroen-vastgesteld-in-2026-moet-goedgekeurd.gml</String>
+                                    <String>http://gismontferland.info/NL.IMRO.1955.ovgggmtalgovmontfl-on01/NL.IMRO.1955.ovgggmtalgovmontfl-on01.gml</String>
                                 </field>
                                 <field name="scenarioIds">
                                     <list>
@@ -159,6 +159,66 @@
                             <scenarioAssociation>
                                 <field name="url">
                                     <String>Overgangsrecht+TAM/validatie_testbestanden_per01012027/structuurvisie/gemeente/NL.IMRO.0119.ZoDoenWeGroen-ontwerp-in-2026-moet-geweigerd.gml</String>
+                                </field>
+                                <field name="scenarioIds">
+                                    <list>
+                                        <String>TAM IMRO validatie V16</String>
+                                    </list>
+                                </field>
+                                <field name="scenarioTypes">
+                                    <list>
+                                        <String>Validation_scenario</String>
+                                    </list>
+                                </field>
+                                <field name="scenarioStorageLocations">
+                                    <list>
+                                        <Byte>2</Byte>
+                                    </list>
+                                </field>
+                            </scenarioAssociation>
+                            <scenarioAssociation>
+                                <field name="url">
+                                    <String>Overgangsrecht+TAM/validatie_testbestanden_per01012027/structuurvisie/gemeente/NL.IMRO.0119.ZoDoenWeGroen-vastgesteld-in-2026-moet-goedgekeurd.gml</String>
+                                </field>
+                                <field name="scenarioIds">
+                                    <list>
+                                        <String>TAM IMRO validatie V16</String>
+                                    </list>
+                                </field>
+                                <field name="scenarioTypes">
+                                    <list>
+                                        <String>Validation_scenario</String>
+                                    </list>
+                                </field>
+                                <field name="scenarioStorageLocations">
+                                    <list>
+                                        <Byte>2</Byte>
+                                    </list>
+                                </field>
+                            </scenarioAssociation>
+                            <scenarioAssociation>
+                                <field name="url">
+                                    <String>Overgangsrecht+TAM/validatie_testbestanden_per01012027/structuurvisie/gemeente/NL.IMRO.0119.ZoDoenWeGroen-vastgesteld-in-2027-moet-geweigerd.gml</String>
+                                </field>
+                                <field name="scenarioIds">
+                                    <list>
+                                        <String>TAM IMRO validatie V16</String>
+                                    </list>
+                                </field>
+                                <field name="scenarioTypes">
+                                    <list>
+                                        <String>Validation_scenario</String>
+                                    </list>
+                                </field>
+                                <field name="scenarioStorageLocations">
+                                    <list>
+                                        <Byte>2</Byte>
+                                    </list>
+                                </field>
+                            </scenarioAssociation>
+                            <scenarioAssociation>
+                                <field name="url">
+                                    <String>https://www.gismontferland.info/NewManifest_STRI2008_1955.xml</String>
                                 </field>
                                 <field name="scenarioIds">
                                     <list>

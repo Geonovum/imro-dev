@@ -1148,17 +1148,34 @@ Geometrie waarnaar verwezen wordt bevat: Surfaces: <iso:value-of select="$begren
         <!-- BEGIN VALIDATIES SVPG: STRUCTUURVISIEPLANGBIED_G -->
         
         <!-- SVPG-001: Blokkeren STRUCTUURVISIE GEMEENTE per 01-01-2024 -->
+         <!-- Na 2024-01-01 mag voor objecttype Structuurvisieplangebied_G typePlan niet zijn 'structuurvisie', tenzij planstatus is ontwerp of vastgesteld-->
          <!-- Vanaf 1-1-2027 kan plantype structuurvisie van gemeente (_G) alleen worden geladen als de (besluit)datum uiterlijk 31 december 2026 is met de planstatus= 'vastgesteld'. Anders upload blokkeren. -->
          <iso:rule context="//imro:Structuurvisieplangebied_G[imro:typePlan = 'structuurvisie']">
              <iso:assert
                  test=" 
-                     number(translate(imro:planstatusInfo/imro:PlanstatusEnDatum/imro:datum, '-', '')) &lt;= 20261231 
+                     number(translate(imro:planstatusInfo/imro:PlanstatusEnDatum/imro:datum, '-', '')) &lt; 20240101
+                 or
+                 (
+                     number(translate(imro:planstatusInfo/imro:PlanstatusEnDatum/imro:datum, '-', '')) &gt;= 20240101 
+                     and
+                     number(translate(imro:planstatusInfo/imro:PlanstatusEnDatum/imro:datum, '-', '')) &lt; 20250101 
+                     and 
+                     (imro:planstatusInfo/imro:PlanstatusEnDatum/imro:planstatus = 'vastgesteld'  
+                     or 
+                     imro:planstatusInfo/imro:PlanstatusEnDatum/imro:planstatus = 'ontwerp')
+                 )
+                 or
+                 (                
+                     number(translate(imro:planstatusInfo/imro:PlanstatusEnDatum/imro:datum, '-', '')) &gt;= 20250101 
+                     and
+                     number(translate(imro:planstatusInfo/imro:PlanstatusEnDatum/imro:datum, '-', '')) &lt; 20270101
                      and 
                      imro:planstatusInfo/imro:PlanstatusEnDatum/imro:planstatus = 'vastgesteld'  
+                 )
                  "> 
                  IMRO-object met gml:id <iso:value-of select="@gml:id"/>, 
                  type = <iso:value-of select="name()"/>: 
-                 Fout SVPG-001: vanaf 1 januari 2027 mag een gemeente alleen omgevingsvisie publiceren op basis van het Wro plantype structuurvisie als deze uiterlijk 31 december 2026 is vastgesteld
+                 Fout SVPG-001: vanaf 1 januari 2027 mag een gemeente alleen omgevingsvisie publiceren op basis van het Wro plantype structuurvisie als deze uiterlijk 31 december 2026 is vastgesteld.
                  </iso:assert>
          </iso:rule>
         
