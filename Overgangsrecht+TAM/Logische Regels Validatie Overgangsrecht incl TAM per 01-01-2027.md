@@ -1,14 +1,14 @@
 # Logische regels validatie Wro instrumenten overgangsrecht inclusief tijdelijke alternatieve maatregelen (TAM)
+MVS 15 decembert 2026
 
-Werkversie 23 november 2026
-
+Samenvatting wijziging:
 Ten opzichte van de vorige versie (18 september 2025) zijn de logische regels gewijzigd voor: 
 
 - **structuurvisie**: per 1-1-2027 blokkeren voor Gemeenten.
 
 Per 1 januari 2027 moet elke gemeente beschikken over een omgevingsvisie. Dat is wettelijk verplicht op grond van het overgangsrecht van de Omgevingswet. De omgevingsvisie moet inhoudelijk voldoen aan de eisen van de wet. Daarnaast moet de visie technisch zijn opgesteld conform de STOP/TPOD-standaard.
 
-
+LEES HIERONDER bij de kop STRUCTUURVISIE de volledige beschrijving voor de nieuwe regels vanaf 1 januari 2027. 
 
 ## Uitgangspunten
 
